@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the First Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the First Circuit, United States, which global-law reads at `united-states/ca1-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the First Circuit, United States, which global-law reads at `united-states/federal/ca1-district/caselaw/`.
 
 Every published opinion of the federal district courts of the First Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 33,572 decisions from 1792-01-01 to the end of the source (F. Supp., F. Supp. 2d, F. Cas., F., F. Supp. 3d, F.R.D., P.R. Fed., B.R., F.2d, Mass. Supp., Ohio Law Abs.).
